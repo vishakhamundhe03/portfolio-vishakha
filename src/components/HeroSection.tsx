@@ -9,9 +9,10 @@ import FloatingElements from "./FloatingElements";
 
 const phrases = [
   "Full Stack Developer",
-  "AI & ML Enthusiast",
-  "Web Developer",
-  "Data Analyst"
+  "frontend developer",
+  "backend developer",
+  "MERN Stack Developer",
+  
 ];
 
 const HeroSection = () => {

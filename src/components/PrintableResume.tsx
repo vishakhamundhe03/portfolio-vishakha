@@ -3,6 +3,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Download } from "lucide-react";
 
+
 const PrintableResume = () => {
   const handleDownload = () => {
   
@@ -12,7 +13,7 @@ const PrintableResume = () => {
     link.href = "/resume.pdf";
     
    
-    link.download = "vishakha M.pdf";
+    link.download = "vishakha_mundhe_resume.pdf ";
     
     
     document.body.appendChild(link);

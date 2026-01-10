@@ -66,7 +66,7 @@ const Index = () => {
             </span>
             <h2 className="text-4xl font-bold mb-6">Who I Am</h2>
             <p className="max-w-3xl mx-auto text-muted-foreground">
-              I'm a Computer Science student specializing in web development. Passionate about programming, web technologies, and building innovative web applications.
+              Computer Science professional specializing in web development and a web technology enthusiast, passionate about programming and building innovative web applications.
             </p>
           </motion.div>
 

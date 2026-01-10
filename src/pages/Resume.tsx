@@ -92,7 +92,7 @@ const Resume = () => {
     {
       title: "stock price perdiction using LSTM",
       description: "Developed an AI-powered system to detect fraudulent activities in income tax filings using machine learning algorithms and data pattern analysis.",
-      technologies: ["Python", "Machine Learning", "AI", "Data Analysis", "TensorFlow"],
+      technologies: ["Python", "Machine Learning", "LSTM"],
       duration: "03/2023 - 04/2023",
       type: "3rd yr college project",
       accomplishments: [
@@ -163,7 +163,7 @@ const Resume = () => {
       name: "Python programming Certificate",
       issuer: "Coursera",
       date: "2022",
-      skills: "Python, Data Analysis, Programming Fundamentals",
+      skills: "Python, lysis, Programming Fundamentals",
       credential: "PST-APL-2022"
     },
     {
